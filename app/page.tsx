@@ -20,8 +20,8 @@ export default function Home() {
         <p className="eyebrow">Strength, structured</p>
         <h1>Fortis support</h1>
         <p className="lede">
-          Help with your training plans, guided sessions, locally stored data,
-          and the Fortis app.
+          Help with training plans, guided sessions, locally stored data,
+          Fortis Pro purchases, and purchase restoration.
         </p>
         <div className="actions">
           <a className="primary-action" href={`mailto:${SUPPORT_EMAIL}`}>
@@ -50,16 +50,17 @@ export default function Home() {
           <p>
             Fortis does not require an account. Training plans, lifts, session
             history, preferences, and backups are handled on your device.
+            Apple processes optional Fortis Pro purchases.
           </p>
         </article>
 
         <article className="panel">
           <p className="panel-number">03</p>
-          <h2>Backups and deletion</h2>
+          <h2>Purchases and backups</h2>
           <p>
-            Use Settings in Fortis to export a backup. Deleting the app removes
-            its locally stored data unless it is retained in an operating-system
-            device backup.
+            Restore Fortis Pro from the Pro screen. Use Settings to export a
+            training backup. Deleting the app removes locally stored data unless
+            it is retained in an operating-system device backup.
           </p>
         </article>
       </section>

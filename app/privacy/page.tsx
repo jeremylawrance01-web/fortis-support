@@ -54,10 +54,17 @@ export default function PrivacyPolicy() {
 
         <h2>Purchases</h2>
         <p>
-          Fortis 1.0 is free and does not offer or initialise subscriptions or
-          in-app purchases. If a future version introduces paid features, this
-          policy and the App Store privacy disclosure will be updated before
-          release.
+          Fortis offers optional Fortis Pro monthly and annual subscriptions,
+          plus a one-time lifetime purchase. Apple processes these purchases
+          through the App Store using StoreKit. Fortis receives only verified
+          product and entitlement status needed to unlock Pro features; we do
+          not receive your Apple ID, payment details, or billing address.
+        </p>
+        <p>
+          Loading prices, purchasing, and restoring purchases require an App
+          Store connection. Apple processes transaction information under
+          Apple’s privacy policy. Fortis does not send purchase information to
+          a Fortis server or to an analytics provider.
         </p>
 
         <h2>Children’s privacy</h2>
